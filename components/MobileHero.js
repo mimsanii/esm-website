@@ -37,9 +37,10 @@ export default function MobileHero() {
           <img
             key={s.src}
             src={thumb(s.src)}
-            alt={s.label}
+            alt={`${s.label} photography by Ecotop Silent Media, Nairobi`}
             className={i === index ? 'on' : ''}
             loading={i === 0 ? 'eager' : 'lazy'}
+            fetchPriority={i === 0 ? 'high' : 'auto'}
             style={s.focus ? { objectPosition: s.focus } : undefined}
           />
         ))}
@@ -47,9 +48,10 @@ export default function MobileHero() {
         <button className={`c-heart ${saved ? 'on' : ''}`} onClick={() => setSaved(!saved)} aria-label="Save" aria-pressed={saved}>
           <Heart width="19" height="19" />
         </button>
+        <h1 className="c-brand">Ecotop Silent Media<small>Photography studio · Nairobi</small></h1>
         <div className="c-hero-text">
           <span className="c-eyebrow" key={index}>{slides[index].label}</span>
-          <h1 key={`h${index}`}>{headline[slides[index].label] || 'Moments'},<br />Captured.</h1>
+          <p className="c-headline" key={`h${index}`}>{headline[slides[index].label] || 'Moments'},<br />Captured.</p>
           <Link href="/#contact" className="c-pill">BOOK THE DATE <ArrowRight width="13" height="13" /></Link>
         </div>
         <div className="c-dots" aria-hidden="true">

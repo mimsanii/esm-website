@@ -5,7 +5,7 @@ import { nav, waLink } from '@/lib/site';
 import { ArrowRight, Calendar, ChevronRight, Close, Menu, WhatsApp } from './Icons';
 
 // Phone & tablet top bar (Concept C): menu left, wordmark (or page title) centre, WhatsApp right.
-export default function MobileTopBar({ title }) {
+export default function MobileTopBar() {
   const [menu, setMenu] = useState(false);
 
   useEffect(() => {
@@ -17,14 +17,9 @@ export default function MobileTopBar({ title }) {
     <>
       <div className="c-top">
         <button className="c-icon" onClick={() => setMenu(true)} aria-label="Open menu"><Menu width="22" height="22" /></button>
-        {title ? (
-          <span className="c-top-title">{title}</span>
-        ) : (
-          <Link href="/" className="c-wordmark" aria-label="Ecotop Silent Media home">
-            <span>ECOTOP</span>
-            <small>SILENT MEDIA</small>
-          </Link>
-        )}
+        <Link href="/" className="c-logo" aria-label="Ecotop Silent Media home">
+          <img src="/logo.png" alt="Ecotop Silent Media logo" width="597" height="418" />
+        </Link>
         <a className="c-icon c-icon-round" href={waLink('Hello ESM, I would like to make an enquiry.')} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
           <WhatsApp width="19" height="19" />
         </a>

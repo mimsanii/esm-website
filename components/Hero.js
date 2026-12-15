@@ -16,12 +16,12 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-content">
-        <p className="eyebrow">Capture <span /> Create <span /> Tell <span /> Remember</p>
-        <h1 className="hero-title">
+        <h1 className="eyebrow hero-brand">Ecotop Silent Media <span /> Photography Studio in Nairobi</h1>
+        <p className="hero-title">
           <span className="accent">Your Imagination,</span>
           <br />
           Our Technology.
-        </h1>
+        </p>
         <p className="hero-sub">
           Photography for weddings, portraits, maternity, events and brands across Kenya.
           We don&apos;t just take pictures. We tell the story you&apos;ll want to relive.

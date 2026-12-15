@@ -2,7 +2,7 @@ import { waLink } from '@/lib/site';
 import { WhatsApp, Plus } from './Icons';
 
 // Edit the answers to match ESM's real policies.
-const faqs = [
+export const faqs = [
   {
     q: 'How do I book a session?',
     a: 'Send us a message on WhatsApp or fill in the contact form below with your date, location and the type of shoot. We confirm availability, share our packages, and your date is secured once the booking deposit is paid.',

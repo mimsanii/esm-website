@@ -61,7 +61,7 @@ export default function Gallery() {
           <button key={p.src} className="g-item" onClick={() => setOpen(i)} aria-label={`Open ${p.category} photo`}>
             <img
               src={p.thumb}
-              alt={`${p.category} photography by Ecotop Silent Media`}
+              alt={`${p.category} photography by Ecotop Silent Media, Nairobi`}
               loading="lazy"
               onError={(e) => { if (!e.currentTarget.dataset.full) { e.currentTarget.dataset.full = '1'; e.currentTarget.src = p.src; } }}
             />
@@ -84,7 +84,7 @@ export default function Gallery() {
             setTouchX(null);
           }}
         >
-          <img key={shown[open].src} src={shown[open].src} alt="" onClick={(e) => e.stopPropagation()} />
+          <img key={shown[open].src} src={shown[open].src} alt={`${shown[open].category} photo by Ecotop Silent Media`} onClick={(e) => e.stopPropagation()} />
           <button className="lb-btn lb-close" onClick={() => setOpen(-1)} aria-label="Close"><Close /></button>
           <button className="lb-btn lb-prev" onClick={(e) => { e.stopPropagation(); go(-1); }} aria-label="Previous"><ArrowRight /></button>
           <button className="lb-btn lb-next" onClick={(e) => { e.stopPropagation(); go(1); }} aria-label="Next"><ArrowRight /></button>

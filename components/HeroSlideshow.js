@@ -31,7 +31,7 @@ export default function HeroSlideshow() {
           <img
             key={s.src}
             src={s.src}
-            alt={s.label}
+            alt={`${s.label} photography by Ecotop Silent Media, Nairobi`}
             className={`slide ${i === index ? 'is-active' : ''}`}
             loading="lazy"
             style={s.focus ? { objectPosition: s.focus } : undefined}

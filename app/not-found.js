@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from '@/components/Icons';
 
-export const metadata = { title: 'Page not found' };
+export const metadata = { title: 'Page not found', robots: { index: false, follow: true } };
 
 export default function NotFound() {
   return (

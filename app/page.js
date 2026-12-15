@@ -11,10 +11,25 @@ import FAQ from '@/components/FAQ';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { faqs } from '@/components/FAQ';
+import { site } from '@/lib/site';
+
+export const metadata = {
+  alternates: { canonical: '/' },
+};
+
+// The homepage FAQ, described for Google (matches the questions shown on the page).
+const faqInfo = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${site.url}/#faq`,
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
 
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqInfo) }} />
       {/* Desktop hero (above 1024px) */}
       <div className="hero-frame desktop-only" id="top">
         <Navbar />
